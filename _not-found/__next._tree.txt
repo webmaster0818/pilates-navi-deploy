@@ -1,3 +1,3 @@
 :HL["/_next/static/chunks/0k0pcv9sbnyr3.css","style"]
 :HL["/_next/static/chunks/021nbp48ha-pb.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"kXCGFOIh5xoPbGBkfEQjt"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"1Y6Cfb_YFP9Le9lV7v6ig"}
